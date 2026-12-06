@@ -42,8 +42,8 @@ import java.nio.charset.StandardCharsets;
  */
 public class MainActivity extends AppCompatActivity {
 
-    private static final String HOME_URL = "https://global-city-tours.vercel.app/";
-    private static final String SITE_HOST = "global-city-tours.vercel.app";
+    private static final String HOME_URL = "https://globalcitytours.com.np/";
+    private static final String SITE_HOST = "globalcitytours.com.np";
     private static final String FACEBOOK_URL =
             "https://www.facebook.com/profile.php?id=61595866479874";
     private static final String TIKTOK_URL =
@@ -186,8 +186,7 @@ public class MainActivity extends AppCompatActivity {
                 || scheme.equals("mailto") || scheme.equals("sms") || scheme.equals("intent");
 
         boolean sameSite = host.equals(SITE_HOST)
-                || host.endsWith("." + SITE_HOST)
-                || host.endsWith("globalcitytours.com.np");
+                || host.endsWith("." + SITE_HOST);
 
         if (externalScheme || (!sameSite && !scheme.equals("https") && !scheme.equals("http"))) {
             openExternally(uri);

@@ -40,7 +40,7 @@ screenshots of different sections of the site, transfer them to your PC.
 Play walks you through 4 tasks. Use `STORE-LISTING.md` for all text:
 
 1. **App details** — short + full description, category *Travel & Local*,
-   contact email, website `https://global-city-tours.vercel.app/`.
+   contact email, website `https://globalcitytours.com.np/`.
 2. **App content** — content rating questionnaire (tick *Yes, my app contains
    material from the categories shown...* → answer mostly "No"; expected
    rating: **Everyone**), privacy policy URL, target audience (all ages),

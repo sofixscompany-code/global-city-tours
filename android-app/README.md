@@ -1,7 +1,7 @@
 # Global City Tours — Android WebView App
 
 Native Android shell around the live site at
-https://global-city-tours.vercel.app/ — package `com.globalcitytours.travel`.
+https://globalcitytours.com.np/ — package `com.globalcitytours.travel`.
 
 ## What's in the app
 

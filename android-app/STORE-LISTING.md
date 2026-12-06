@@ -16,9 +16,9 @@ Everything you need to paste into Play Console. Package: **com.globalcitytours.t
 | Category | **Travel & Local** (primary), Maps & Navigation (secondary, optional) |
 | Tags | travel, flight, ticket, tours, Nepal, Kathmandu, hotel booking, cargo |
 | Content rating | Everyone |
-| Website | https://global-city-tours.vercel.app/ |
+| Website | https://globalcitytours.com.np/ |
 | Email | globalcitytraveltours@gmail.com |
-| Privacy policy URL | https://global-city-tours.vercel.app/privacy.html |
+| Privacy policy URL | https://globalcitytours.com.np/privacy.html |
 
 ### Short description (max 80 chars)
 

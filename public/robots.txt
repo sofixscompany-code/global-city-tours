@@ -11,4 +11,4 @@ Disallow: /ses_*.json
 # The brochure is linked, not crawled for content
 Allow: /assets/brochure.pdf
 
-Sitemap: https://global-city-tours.vercel.app/sitemap.xml
+Sitemap: https://globalcitytours.com.np/sitemap.xml
