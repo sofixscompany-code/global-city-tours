@@ -108,8 +108,9 @@ export default function Footer() {
               <li>
                 <Icon name="phone" />
                 <span>
-                  <a href={`tel:+${company.phoneRaw[0]}`}>{company.phones[0]}</a>
-                  <a href={`tel:+${company.phoneRaw[1]}`}>{company.phones[1]}</a>
+                  {company.phones.map((phone, i) => (
+                    <a key={company.phoneRaw[i]} href={`tel:+${company.phoneRaw[i]}`}>{phone}</a>
+                  ))}
                 </span>
               </li>
               <li>

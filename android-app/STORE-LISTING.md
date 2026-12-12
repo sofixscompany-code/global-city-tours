@@ -53,7 +53,7 @@ WHY TRAVELLERS CHOOSE US
 
 ONE MESSAGE TO BOOK
 Chat with us directly on WhatsApp: +977 9851150530
-Call: +977 9851150530 · +977 9851450530
+Call: +977 9851150530 · +977 9851450530 · 01-5932478
 Email: globalcitytraveltours@gmail.com
 Office: Gokarneshwor-8, Attarkhel, Kathmandu, Nepal
 Hours: Sunday – Friday, 9:00 AM – 6:00 PM

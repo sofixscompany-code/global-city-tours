@@ -9,13 +9,13 @@ export const company = {
   tagline: 'Travel Beyond Boundaries.',
   address: 'Gokarneshwor-8, Attarkhel, Kathmandu',
   addressLines: ['Gokarneshwor-8, Attarkhel', 'Kathmandu, Nepal'],
-  phones: ['+977 9851150530', '+977 9851450530'],
-  phoneRaw: ['9779851150530', '9779851450530'],
+  phones: ['+977 9851150530', '+977 9851450530', '01-5932478'],
+  phoneRaw: ['9779851150530', '9779851450530', '97715932478'],
   email: 'globalcitytraveltours@gmail.com',
   hours: 'Sunday – Friday : 9:00 AM – 6:00 PM',
   hoursShort: 'Sun – Fri : 9:00 AM – 6:00 PM',
   mapsUrl: 'https://maps.google.com/?q=Gokarneshwor-8+Attarkhel+Kathmandu',
-  brochure: '/assets/brochure.pdf?v=3',
+  brochure: '/assets/brochure.pdf?v=4',
 }
 
 export const socialLinks = [

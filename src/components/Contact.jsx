@@ -123,9 +123,12 @@ export default function Contact() {
                   <div>
                     <small>Phone</small>
                     {' '}
-                    <a href={`tel:+${company.phoneRaw[0]}`}>{company.phones[0]}</a>
-                    {' '}
-                    <a href={`tel:+${company.phoneRaw[1]}`}>{company.phones[1]}</a>
+                    {company.phones.map((phone, i) => (
+                      <span key={company.phoneRaw[i]}>
+                        {i > 0 && ' · '}
+                        <a href={`tel:+${company.phoneRaw[i]}`}>{phone}</a>
+                      </span>
+                    ))}
                   </div>
                 </li>
                 <li>
